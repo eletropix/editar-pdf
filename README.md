@@ -28,6 +28,10 @@ Tudo é feito no seu navegador. A página está configurada para não contactar 
 
 O código da página tem licença MIT: ver [LICENSE](LICENSE). Inclui as bibliotecas [pdf-lib](https://github.com/Hopding/pdf-lib) (MIT), [JSZip](https://github.com/Stuk/jszip) (MIT), [pako](https://github.com/nodeca/pako) (MIT), [PDF.js](https://github.com/mozilla/pdf.js) (Apache 2.0) e [core-js](https://github.com/zloirock/core-js) (MIT), cada uma com a sua licença: ver [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
+## Apoiar o projeto
+
+Estas páginas são gratuitas. Se lhe foram úteis e quiser apoiar o desenvolvimento, pode oferecer um café em [buymeacoffee.com/eletropix](https://buymeacoffee.com/eletropix). Obrigado!
+
 ---
 
 # PDF Editor (English)
@@ -39,3 +43,5 @@ A web page to merge, split, reorder and edit PDFs in the browser. Your files nev
 **Privacy:** everything happens in your browser. The page is set up so that it cannot contact any external address.
 
 **Licence:** the page code is MIT, see [LICENSE](LICENSE). Bundled libraries keep their own licences: pdf-lib, JSZip, pako and core-js (MIT) and PDF.js (Apache 2.0). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+**Support:** these pages are free. If they helped you, you can support the work at [buymeacoffee.com/eletropix](https://buymeacoffee.com/eletropix). Thank you!
