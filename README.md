@@ -30,7 +30,7 @@ O código da página tem licença MIT: ver [LICENSE](LICENSE). Inclui as bibliot
 
 ## Apoiar o projeto
 
-Estas páginas são gratuitas. Se lhe foram úteis e quiser apoiar o desenvolvimento, pode oferecer um café em [buymeacoffee.com/eletropix](https://buymeacoffee.com/eletropix). Obrigado!
+Estas páginas são gratuitas. Se lhe foram úteis e quiser apoiar o desenvolvimento, pode oferecer um café em [ko-fi.com/eletropix](https://ko-fi.com/eletropix). Obrigado!
 
 ---
 
@@ -44,4 +44,4 @@ A web page to merge, split, reorder and edit PDFs in the browser. Your files nev
 
 **Licence:** the page code is MIT, see [LICENSE](LICENSE). Bundled libraries keep their own licences: pdf-lib, JSZip, pako and core-js (MIT) and PDF.js (Apache 2.0). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
-**Support:** these pages are free. If they helped you, you can support the work at [buymeacoffee.com/eletropix](https://buymeacoffee.com/eletropix). Thank you!
+**Support:** these pages are free. If they helped you, you can support the work at [ko-fi.com/eletropix](https://ko-fi.com/eletropix). Thank you!
